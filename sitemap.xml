@@ -2,5 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://kbaoooo.github.io/</loc></url>
 <url><loc>https://kbaoooo.github.io/about.html</loc></url>
-<url><loc>https://kbaoooo.github.io/blog.html</loc></url>
+<url><loc>https://kbaoooo.github.io/blog.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://kbaoooo.github.io/blog/i-became-a-developer-after-chatgpt.html</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>
