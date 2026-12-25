@@ -1,0 +1,16 @@
+# This repository is the public website, so only the files listed here are published.
+# The admin, the server and site.db (which holds drafts) stay on this computer.
+/*
+!/.gitignore
+!/.nojekyll
+!/CNAME
+!/index.html
+!/blog.html
+!/blog/
+!/images/
+!/photo.jpg
+!/style.css
+!/copy.js
+!/robots.txt
+!/sitemap.xml
+*.tmp

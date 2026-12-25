@@ -1,0 +1,71 @@
+/* Used by the public pages and by the preview in the blog admin. */
+html { scrollbar-gutter: stable; } /* keeps the text in place between short and long pages */
+.page {
+  max-width: 60rem;
+  color: #222;
+  font: 1.125rem/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
+}
+body.page {
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 4rem;
+}
+
+.page nav {
+  margin-bottom: 2.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid #ddd;
+  font-size: 1rem;
+}
+.page nav a, .page nav b { display: inline-block; padding: 0.5rem 0; }
+.page a { color: #0b57a4; }
+.page time { color: #666; font-size: 1rem; }
+
+.page h1, .page h2, .page h3, .page h4 { margin: 2.5rem 0 0.75rem; line-height: 1.3; }
+.page h1 { margin: 0 0 0.5rem; font-size: clamp(1.625rem, 1.25rem + 2vw, 2.125rem); }
+.page h2 { font-size: 1.5rem; }
+.page h3 { font-size: 1.25rem; }
+.page h4 { font-size: 1.125rem; }
+
+.page .posts { margin: 1.5rem 0; padding: 0; list-style: none; }
+.page .posts li { padding: 1.75rem 0; border-top: 1px solid #ddd; }
+.page .posts h2 { margin: 0.25rem 0 0.5rem; }
+.page .posts h2 a { color: inherit; text-decoration: none; }
+.page .posts h2 a:hover { color: #0b57a4; text-decoration: underline; }
+.page .posts p { margin-bottom: 0.5rem; color: #444; }
+
+.page article { margin-top: 2rem; }
+.page p, .page ul, .page ol, .page pre, .page blockquote { margin: 0 0 1.25rem; }
+.page img { display: block; max-width: 100%; max-height: 80vh; height: auto; margin: 1.5rem auto; }
+.page blockquote { padding-left: 1rem; border-left: 3px solid #ccc; color: #555; }
+.page li:has(> input) { list-style: none; margin-left: -1.4rem; }
+.page li > ul, .page li > ol { margin-bottom: 0; }
+.page table { display: block; margin: 0 0 1.25rem; overflow-x: auto; border-collapse: collapse; font-size: 1rem; }
+.page th, .page td { padding: 0.4rem 0.75rem; border: 1px solid #ddd; }
+.page th { background: #f5f5f5; }
+.page hr { margin: 2.5rem 0; border: 0; border-top: 1px solid #ddd; }
+
+.page code { padding: 0.15em 0.4em; border: 1px solid #d5d5d5; border-radius: 4px; background: #eee; color: #b3204d; -webkit-box-decoration-break: clone; box-decoration-break: clone; font: 0.9em Consolas, Menlo, "DejaVu Sans Mono", monospace; }
+.page pre { padding: 1rem 1.25rem; overflow-x: auto; border-radius: 6px; background: #1f2430; line-height: 1.5; }
+.page pre code { padding: 0; border: 0; background: none; color: #e6e6e6; font-size: 0.85em; }
+.page .code { margin: 0 0 1.25rem; border-radius: 6px; background: #1f2430; }
+.page .code pre { margin: 0; padding-top: 0; }
+.page .code button { display: block; margin-left: auto; padding: 0.5rem 1rem; border: 0; background: none; color: #b8c1cf; font-family: inherit; font-size: 0.875rem; line-height: 1.4; cursor: pointer; }
+.page .code button:hover { color: #fff; text-decoration: underline; }
+.page .code button:focus-visible { outline: 2px solid #8ec8ff; outline-offset: -4px; }
+
+/* Home page */
+.page .photo { width: 200px; margin: 1.5rem 0; border-radius: 6px; }
+.page .muted { color: #666; font-size: 1rem; }
+.page .jobs { padding: 0; list-style: none; }
+.page .jobs li { display: flex; gap: 1rem; margin-bottom: 1.5rem; line-height: 1.5; }
+.page .jobs img { flex: none; width: 48px; margin: 0.2rem 0 0; align-self: flex-start; }
+
+/* Syntax colors, class names come from highlight.js */
+.hljs-comment, .hljs-quote { color: #9aa5b5; }
+.hljs-keyword, .hljs-operator, .hljs-selector-tag, .hljs-name { color: #ff9d8a; }
+.hljs-string, .hljs-regexp, .hljs-addition { color: #a5d6a7; }
+.hljs-number, .hljs-literal, .hljs-meta, .hljs-symbol { color: #f2c879; }
+.hljs-title, .hljs-section, .hljs-attr, .hljs-attribute, .hljs-property, .hljs-selector-class, .hljs-selector-id { color: #8ec8ff; }
+.hljs-type, .hljs-built_in, .hljs-variable, .hljs-template-variable { color: #d2b3ff; }
+.hljs-deletion { color: #ffb3b3; }
